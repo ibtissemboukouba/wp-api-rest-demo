@@ -1,0 +1,298 @@
+# Copyright (C) 2025 PLEASE ADD YOU FULL NAME HERE
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WPMU DEV Plugin Test - Forminator Developer Position 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wpmudev-plugin-test\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-10-13T13:05:09+02:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+
+#. Plugin Name of the plugin
+#: wpmudev-plugin-test.php
+msgid "WPMU DEV Plugin Test - Forminator Developer Position"
+msgstr ""
+
+#. Description of the plugin
+#: wpmudev-plugin-test.php
+msgid "A plugin focused on testing coding skills."
+msgstr ""
+
+#. Author of the plugin
+#: wpmudev-plugin-test.php
+msgid "PLEASE ADD YOU FULL NAME HERE"
+msgstr ""
+
+#: app/Admin_Pages/GoogleDrive.php:82
+#: assets/js/drivetestpage.min.js:245
+msgid "Google Drive Test"
+msgstr ""
+
+#: app/Endpoints/V1/Drive_API.php:164
+msgid "You do not have permission to perform this action"
+msgstr ""
+
+#: app/Endpoints/V1/Drive_API.php:177
+msgid "Missing or invalid credentials"
+msgstr ""
+
+#: app/Endpoints/V1/Drive_API.php:203
+msgid "Credentials saved successfully. Please authorize your account to Google Drive."
+msgstr ""
+
+#: app/Posts_Maintenance/PostsMaintenance.php:58
+#: app/Posts_Maintenance/PostsMaintenance.php:70
+#: assets/js/postsscan.min.js:101
+msgid "Posts Maintenance"
+msgstr ""
+
+#: app/Posts_Maintenance/PostsMaintenance_Cron.php:42
+msgid "Daily"
+msgstr ""
+
+#: app/Posts_Maintenance/PostsMaintenance_REST.php:75
+msgid "Scan completed successfully"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:34
+msgid "Success"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:41
+msgid "Please enter both Client ID and Client Secret."
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:65
+msgid "Failed to save credentials"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:68
+msgid "Credentials saved successfully."
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:74
+msgid "Error saving credentials."
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:100
+msgid "Failed to start authentication"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:109
+msgid "Unexpected error during authentication"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:161
+msgid "File upload failed"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:164
+msgid "File uploaded successfully:"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:173
+msgid "Error uploading file"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:223
+msgid "Failed to create folder"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:226
+msgid "Folder created successfully:"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:234
+msgid "Error creating folder"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:247
+msgid "Test Google Drive API integration for applicant assessment"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:259
+msgid "Set Google Drive Credentials"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:265
+msgid "You can get Client ID from <a>Google Cloud Console</a>. Make sure to enable Google Drive API."
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:270
+msgid "Client ID"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:279
+msgid "You can get Client Secret from <a>Google Cloud Console</a>."
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:284
+msgid "Client Secret"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:293
+msgid "Please use this URL <em>{{url}}</em> in your Google API's <strong>Authorized redirect URIs</strong> field."
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:299
+msgid "Required scopes for Google Drive API:"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:313
+msgid "Save Credentials"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:321
+#: assets/js/drivetestpage.min.js:349
+msgid "Authenticate with Google Drive"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:325
+msgid "Please authenticate with Google Drive to proceed with the test."
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:326
+msgid "This test will require the following permissions:"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:328
+msgid "View and manage Google Drive files"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:329
+msgid "Upload new files to Drive"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:330
+msgid "Create folders in Drive"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:340
+msgid "Change Credentials"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:359
+msgid "Upload File to Drive"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:369
+msgid "Selected:"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:380
+msgid "Upload to Drive"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:389
+msgid "Create New Folder"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:394
+msgid "Folder Name"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:397
+msgid "Enter folder name"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:408
+msgid "Create Folder"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:417
+msgid "Your Drive Files"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:424
+msgid "Refresh Files"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:432
+#: assets/js/drivetestpage.min.js:436
+msgid "Loading files..."
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:440
+msgid "Name:"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:441
+msgid "Type:"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:441
+msgid "Folder"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:441
+msgid "File"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:443
+msgid "Size:"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:443
+msgid "Unknown"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:445
+msgid "Modified Date:"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:445
+msgid "Unknown date"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:456
+msgid "View in Drive"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:465
+msgid "Download"
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:475
+msgid "No files found in your Drive. Upload a file or create a folder to get started."
+msgstr ""
+
+#: assets/js/drivetestpage.min.js:485
+msgid "Load More"
+msgstr ""
+
+#: assets/js/postsscan.min.js:64
+msgid "Error fetching progress"
+msgstr ""
+
+#: assets/js/postsscan.min.js:73
+msgid "Starting scan..."
+msgstr ""
+
+#: assets/js/postsscan.min.js:89
+msgid "Error during scan: "
+msgstr ""
+
+#: assets/js/postsscan.min.js:94
+msgid "An unexpected error occurred."
+msgstr ""
+
+#: assets/js/postsscan.min.js:102
+msgid "Select post types to scan and click the button."
+msgstr ""
+
+#: assets/js/postsscan.min.js:122
+msgid "Scanning..."
+msgstr ""
+
+#: assets/js/postsscan.min.js:122
+msgid "Scan Posts"
+msgstr ""
+
+#: assets/js/postsscan.min.js:137
+msgid "All done!"
+msgstr ""

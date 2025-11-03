@@ -1,0 +1,61 @@
+{
+	"name": "wpmudev-plugin-test",
+	"version": "1.0.0",
+	"description": "WOMU DEV Plugin Test",
+	"main": "index.js",
+	"directories": {
+		"test": "tests"
+	},
+	"scripts": {
+		"watch": "clear && webpack --watch --mode development",
+		"composer": "composer install --no-dev --optimize-autoloader",
+		"compile": "clear && webpack --progress --mode production",
+		"translate": "wp i18n make-pot ./ languages/wpmudev-plugin-test.pot --exclude=builds/,node_modules/,src,builds --ignore-domain --allow-root",
+		"build": "clear && npm run composer && npx grunt preBuildClean && npm run compile && npm run translate && grunt build && grunt finish",
+		"test": "phpunit --configuration phpunit.xml"
+	},
+	"author": "WPMU DEV",
+	"license": "GPL-3.0",
+	"dependencies": {
+		"@wordpress/api-fetch": "^6.43.0",
+		"@wordpress/element": "^5.23.0",
+		"@wpmudev/shared-ui": "2.12.23"
+	},
+	"devDependencies": {
+		"@babel/core": "^7.28.4",
+		"@babel/preset-env": "^7.28.3",
+		"@babel/preset-react": "^7.27.1",
+		"@fullhuman/postcss-purgecss": "^7.0.2",
+		"@wordpress/scripts": "^26.17.0",
+		"babel-loader": "^8.4.1",
+		"clean-webpack-plugin": "^4.0.0",
+		"css-loader": "^6.7.1",
+		"eslint-plugin-react": "^7.29.4",
+		"grunt": "^1.0.4",
+		"grunt-checktextdomain": "^1.0.1",
+		"grunt-contrib-clean": "^2.0.0",
+		"grunt-contrib-compress": "^1.6.0",
+		"grunt-contrib-copy": "^1.0.0",
+		"grunt-contrib-rename": "^0.2.0",
+		"grunt-replace": "^1.0.1",
+		"grunt-search": "^0.1.8",
+		"grunt-shell": "^4.0.0",
+		"grunt-wp-i18n": "^1.0.3",
+		"gulp": "4.0.2",
+		"image-minimizer-webpack-plugin": "^4.1.4",
+		"imagemin": "^9.0.1",
+		"imagemin-mozjpeg": "^10.0.0",
+		"imagemin-pngquant": "^10.0.0",
+		"imagemin-svgo": "^11.0.1",
+		"load-grunt-tasks": "^5.1.0",
+		"mini-css-extract-plugin": "^2.6.0",
+		"postcss-loader": "^8.2.0",
+		"react": "^18.2.0",
+		"react-dom": "^18.2.0",
+		"sass": "^1.93.2",
+		"sass-loader": "^16.0.5",
+		"style-loader": "^3.3.1",
+		"webpack": "^5.102.1",
+		"webpack-cli": "^4.10.0"
+	}
+}
